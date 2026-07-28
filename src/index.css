@@ -1,0 +1,24 @@
+:root {
+  font: 16px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fa;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #0d0d1a; }
+}
+
+#root {
+  min-height: 100svh;
+}
